@@ -326,13 +326,17 @@ a:hover{
     .newsletter{
         display: flex;
         flex-direction: column;
+        padding-bottom: 15px;
     }
     
     .newsletter-titulo{
         margin-top: 15px;
-
     }
     
+    .newsletter-descripcion{
+        padding-bottom: 5px;
+    }
+
     .newsletter-botones{
         width: 60%;
     }
