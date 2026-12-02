@@ -292,7 +292,7 @@ a:hover{
 
 @media (max-width: 1480px) {
     .hero{
-        min-height: 60vh;
+        min-height: 43vh;
         width: 100%;
     }
 
@@ -330,7 +330,7 @@ a:hover{
     }
 
     input{
-        width: 32.7%;
+        width: 32.5%;
         height: 6vh;
     }
 }
