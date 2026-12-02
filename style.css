@@ -292,7 +292,7 @@ a:hover{
 
 @media (max-width: 1480px) {
     .hero{
-        min-height: 43vh;
+        min-height: 20vh;
         width: 100%;
     }
 
@@ -319,13 +319,21 @@ a:hover{
         margin-top: 25px;
     }
 
+    .recetas img{
+        margin-bottom: 15px;
+    }
+
     .newsletter{
         display: flex;
         flex-direction: column;
     }
     
+    .newsletter-titulo{
+        margin-top: 15px;
+
+    }
+    
     .newsletter-botones{
-        margin: auto;
         width: 60%;
     }
 
