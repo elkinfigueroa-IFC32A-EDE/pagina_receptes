@@ -319,9 +319,24 @@ a:hover{
 
     .hero{
         min-height: 25vh;
-        height: 80vh;
+        height: 50vh;
         width: 100%;
-    }   
+        background-position: 25%;
+    }
+
+    .hero-contenido h3{
+        font-size: 50px;
+    }
+
+    .hero-contenido h1{
+        font-size: 75px;
+        width: 75%;
+    }
+    
+    .hero-contenido a{
+        width: 200%;
+    }
+
 
     .header-nav{
         opacity: 0;
@@ -331,10 +346,18 @@ a:hover{
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: repeat(3, 1fr);
-        gap: 8px;
         text-align: center;
         height: 15%;
         border-bottom: #000000 solid 1px
+    }
+
+    .categorias-nav p{
+        font-size: 30px;
+    }
+
+    .categorias-nav a{
+        font-weight: bold;
+        font-size: 30px;
     }
 
     .texto-nav{
@@ -367,18 +390,14 @@ a:hover{
     .newsletter{
         display: flex;
         flex-direction: column;
-        padding-bottom: 15px;
     }
     
     .newsletter-titulo{
         margin-top: 15px;
     }
-    
-    .newsletter-descripcion{
-        padding-bottom: 5px;
-    }
 
     .newsletter-botones{
+        margin-top: 2%;
         width: 60%;
     }
 
