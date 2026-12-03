@@ -43,9 +43,16 @@ header{
 }
 
 .logo2{
-    padding-right: 15px;
     height: 50px; 
     width: 50px;
+}
+
+.logo2m{
+    margin: 0;
+    padding: 0;
+    height: 0px; 
+    width: 0px;
+    opacity: 0;
 }
 
 .logo3{
@@ -72,6 +79,11 @@ nav{
 .menu-item{
     align-content: center;
     height: 5vh;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.texto-nav{
     margin-right: 20px;
     margin-left: 20px;
 }
@@ -291,26 +303,45 @@ a:hover{
 }
 
 @media (max-width: 1480px) {
+
+    .logo2m{
+        opacity: 1;
+        padding-right: 15px;
+        height: 50px;
+        width: 50px;
+    }
+
     .hero{
         min-height: 25vh;
+        height: 80vh;
         width: 100%;
-    }
-    
-    .hero-contenido{
-        margin-bottom: 20px;
     }   
+
+    .header-nav{
+        opacity: 0;
+    }
+
+    .categorias-nav{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+        text-align: center;
+        height: 15%;
+        border-bottom: #000000 solid 1px
+    }
+
+    .texto-nav{
+        grid-column: span 2 / span 2;
+    }
 
     .recetas-lista{
         align-items: center;
         flex-direction: column;
     }
 
-    .receta-descripcion{
-        text-align: center;
-    }
-
     .recetas{
-        text-align: center;
+        text-align: left;
         margin-bottom: 25px;
     }
 
