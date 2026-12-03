@@ -334,9 +334,9 @@ a:hover{
     }
     
     .hero-contenido a{
-        width: 200%;
+        margin-left: 15px;
+        font-size: 40px;
     }
-
 
     .header-nav{
         opacity: 0;
@@ -364,6 +364,10 @@ a:hover{
         grid-column: span 2 / span 2;
     }
 
+    .titulo-seccion{
+        font-size: 40px;
+    }
+
     .recetas-lista{
         align-items: center;
         flex-direction: column;
@@ -371,7 +375,8 @@ a:hover{
 
     .recetas{
         text-align: left;
-        margin-bottom: 25px;
+        margin-bottom: 40px;
+        font-size: 25px;
     }
 
     .recetas-lista2{
@@ -387,18 +392,49 @@ a:hover{
         margin-bottom: 15px;
     }
 
+    .recetas a{
+        font-size: 30px;
+    }
+
     .newsletter{
         display: flex;
         flex-direction: column;
+        height: 100%;
+        padding-bottom: 15px;
     }
     
     .newsletter-titulo{
+        font-size: 30px;
         margin-top: 15px;
     }
 
+    .newsletter-descripcion{
+        font-size: 25px;
+    }
+
     .newsletter-botones{
+        font-size: 15px;
         margin-top: 2%;
         width: 60%;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer img{
+        margin-bottom: 25px;
+    }
+
+    .section-footer{
+        width: 85%;
+        font-size: 25px;
+    }
+
+    .section-footer2{
+        width: 100%;
     }
 
     input{
