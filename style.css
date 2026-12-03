@@ -292,9 +292,13 @@ a:hover{
 
 @media (max-width: 1480px) {
     .hero{
-        min-height: 20vh;
+        min-height: 25vh;
         width: 100%;
     }
+    
+    .hero-contenido{
+        margin-bottom: 20px;
+    }   
 
     .recetas-lista{
         align-items: center;
