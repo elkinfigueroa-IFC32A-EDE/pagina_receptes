@@ -159,6 +159,8 @@ h1{
 }
 
 .recetas-lista2 section{
+    width: 90vw;
+    height: 60vh;
     position: relative;
     overflow: hidden;
     border-radius: 12px;
@@ -304,7 +306,7 @@ a:hover{
     background-color: #ffebcd;
 }
 
-@media (max-width: 1480px) {
+@media (max-width: 1068px) {
 
     .logo2m{
         opacity: 1;
@@ -373,6 +375,11 @@ a:hover{
         flex-direction: column;
     }
 
+    .recetas-lista img{
+        width: 90vw;
+        height: 60vh;
+    }
+
     .recetas{
         text-align: left;
         margin-bottom: 40px;
@@ -386,6 +393,11 @@ a:hover{
 
     .recetas2{
         margin-top: 25px;
+    }
+
+    .recetas-lista2 img{
+        width: 90vw;
+        height: 60vh;
     }
 
     .recetas img{
